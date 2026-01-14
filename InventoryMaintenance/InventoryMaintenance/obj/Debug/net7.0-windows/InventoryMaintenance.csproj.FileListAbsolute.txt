@@ -1,0 +1,17 @@
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.exe
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.deps.json
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.runtimeconfig.json
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\bin\Debug\net7.0-windows\InventoryMaintenance.pdb
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.frmInventoryMaint.resources
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.frmNewItem.resources
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.csproj.GenerateResource.cache
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.AssemblyInfoInputs.cache
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.AssemblyInfo.cs
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.csproj.CoreCompileInputs.cache
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\refint\InventoryMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.pdb
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\InventoryMaintenance.genruntimeconfig.cache
+C:\Users\dtharp1s\Downloads\C#\Review Ex\drive-download-20251124T185829Z-1-001\ch18\InventoryMaintenance\InventoryMaintenance\obj\Debug\net7.0-windows\ref\InventoryMaintenance.dll
